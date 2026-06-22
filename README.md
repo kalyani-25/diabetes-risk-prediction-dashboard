@@ -85,5 +85,5 @@ open results/risk_dashboard.html
 - Interactive dashboard development with Plotly
 - Communication of risk factors to non-technical stakeholders
 
-## How This Helps in a Data Scientist Role
+## How Project This Helps 
 This project demonstrates the full workflow from risk-factor feature design to predictive modeling and interactive visualization, which is directly relevant to healthcare analytics, population health, and chronic disease prevention work.
